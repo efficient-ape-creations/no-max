@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cargo test *)",
+      "Bash(cargo build *)",
+      "Bash(cargo check *)",
+      "Bash(cargo clippy *)",
+      "Bash(cargo fmt *)",
+      "Bash(cargo xtask check)",
+      "Bash(cargo xtask build)",
+      "Bash(cargo xtask probe *)",
+      "Bash(cargo xtask bundle *)",
+      "PowerShell(cargo test *)",
+      "PowerShell(cargo build *)",
+      "PowerShell(cargo check *)",
+      "PowerShell(cargo clippy *)",
+      "PowerShell(cargo fmt *)",
+      "PowerShell(cargo xtask check)",
+      "PowerShell(cargo xtask build)",
+      "PowerShell(cargo xtask probe *)",
+      "PowerShell(cargo xtask bundle *)"
+    ]
+  }
+}

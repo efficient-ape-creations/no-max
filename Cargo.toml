@@ -1,0 +1,23 @@
+[workspace]
+members = ["core", "plugin", "xtask"]
+resolver = "2"
+
+# One place for what every crate shares
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.86"
+license = "GPL-3.0-or-later"
+
+[profile.release]
+lto = "thin"
+strip = "symbols"
+codegen-units = 1   # slower build, faster DSP: the optimiser sees the whole crate at once
+
+# Debug builds of DSP are unusably slow at opt-level 0; 1 keeps them debuggable
+[profile.dev]
+opt-level = 1
+
+# Tests run real audio-length loops; optimise them
+[profile.test]
+opt-level = 2

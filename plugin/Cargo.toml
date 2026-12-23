@@ -1,0 +1,16 @@
+[package]
+name = "blank_device"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+blank_device_core = { path = "../core" }
+# assert_process_allocs: in DEBUG builds, allocating on the audio thread aborts
+# with a message. Bundle without --release now and then and try it in Live.
+nih_plug = { git = "https://github.com/robbert-vdh/nih-plug.git", features = ["assert_process_allocs"] }
+nih_plug_egui = { git = "https://github.com/robbert-vdh/nih-plug.git" }

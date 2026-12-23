@@ -1,0 +1,6 @@
+# Cargo.lock (nih-plug from git) is known to build with this toolchain.
+# Bump both together (and the version in .github/workflows/check.yml),
+# then run `cargo xtask check`.
+[toolchain]
+channel = "1.86.0"
+components = ["rustfmt", "clippy"]

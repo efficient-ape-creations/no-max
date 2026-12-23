@@ -1,0 +1,3 @@
+# Batch files must keep Windows line endings: cmd.exe mishandles labels in LF files.
+*.cmd text eol=crlf
+*.bat text eol=crlf

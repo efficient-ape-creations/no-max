@@ -1,0 +1,9 @@
+[alias]
+xtask = "run --package xtask --release --"
+
+# AVX2/FMA (x86-64-v3): Intel CPUs since 2013 (Haswell), AMD since 2015.
+# Lets the compiler vectorise DSP loops much better. Delete these two lines
+# if a plugin must run on an older CPU: on one without AVX2, the plugin
+# crashes Live with an "illegal instruction" error.
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-cpu=x86-64-v3"]
